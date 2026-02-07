@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-iceberg"
+name = "iflow-mcp_ahodroj-mcp-server-iceberg"
 version = "0.1.0"
 description = "MCP server for interacting with an Apache Iceberg catalog and data lake"
 readme = "README.md"
@@ -26,4 +26,4 @@ packages = ["src/mcp_server_iceberg"]
 
 
 [project.scripts]
-mcp-server-iceberg = "mcp_server_iceberg.server:run_server"  
+mcp-server-iceberg = "mcp_server_iceberg.server:run_server"
